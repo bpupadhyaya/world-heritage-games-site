@@ -5,7 +5,7 @@ path: "/apps/sports-and-skill-of-the-world/"
 ---
 # Sports & Skill of the World
 
-A mobile app (iPhone, iPad & Android) with 18 playable sports and skill games from 23 countries. Live on Google Play. Submitted to the App Store; in review, and the store link appears here the day it goes live.
+A mobile app (iPhone, iPad & Android) with 18 playable sports and skill games from 23 countries. Live on the App Store and Google Play.
 
 Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
 
