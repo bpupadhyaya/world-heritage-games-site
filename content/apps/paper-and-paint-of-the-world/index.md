@@ -5,7 +5,7 @@ path: "/apps/paper-and-paint-of-the-world/"
 ---
 # Paper & Paint of the World
 
-A mobile app (iPhone, iPad & Android) with 20 playable paper and paint crafts from 14 countries. Live on Google Play. Submitted to the App Store; in review, and the store link appears here the day it goes live.
+A mobile app (iPhone, iPad & Android) with 20 playable paper and paint crafts from 14 countries. Live on the App Store and Google Play.
 
 Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
 
