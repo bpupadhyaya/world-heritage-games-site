@@ -5,7 +5,7 @@ path: "/apps/handmade-paper-of-the-world/"
 ---
 # Handmade Paper of the World
 
-A mobile app (iPhone, iPad & Android) with 6 playable handmade paper and papermaking traditions from 7 countries. Live on Google Play. Submitted to the App Store; in review, and the store link appears here the day it goes live.
+A mobile app (iPhone, iPad & Android) with 6 playable handmade paper and papermaking traditions from 7 countries. Live on Google Play and the App Store.
 
 Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
 

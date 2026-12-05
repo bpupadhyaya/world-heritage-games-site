@@ -5,7 +5,7 @@ path: "/apps/asian-and-island-percussion/"
 ---
 # Asian & Island Percussion
 
-A mobile app (iPhone, iPad & Android) with 11 playable drums and percussion of Asia and the Pacific from 9 countries. Live on Google Play. Submitted to the App Store; in review, and the store link appears here the day it goes live.
+A mobile app (iPhone, iPad & Android) with 11 playable drums and percussion of Asia and the Pacific from 9 countries. Live on Google Play and the App Store.
 
 Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
 

@@ -5,7 +5,7 @@ path: "/apps/reeds-and-pipes-of-the-world/"
 ---
 # Reeds & Pipes of the World
 
-A mobile app (iPhone, iPad & Android) with 9 playable shawms and bagpipes from 7 countries. Live on Google Play. Submitted to the App Store; in review, and the store link appears here the day it goes live.
+A mobile app (iPhone, iPad & Android) with 9 playable shawms and bagpipes from 7 countries. Live on Google Play and the App Store.
 
 Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
 
