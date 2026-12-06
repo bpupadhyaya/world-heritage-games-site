@@ -7,7 +7,7 @@ path: "/apps/jewels-and-glass-of-the-world/"
 
 A mobile app (iPhone, iPad & Android) with 6 playable jewellery, beadwork and glass traditions from 5 countries. Live on Google Play. Submitted to the App Store; in review, and the store link appears here the day it goes live.
 
-Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
+Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The jewellery and glass crafts
 

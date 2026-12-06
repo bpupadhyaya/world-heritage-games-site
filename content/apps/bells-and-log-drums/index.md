@@ -7,7 +7,7 @@ path: "/apps/bells-and-log-drums/"
 
 A mobile app (iPhone, iPad & Android) with 6 playable log drums and bells of West Africa from 3 countries. Live on the App Store.
 
-Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
+Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The log drums and bells
 

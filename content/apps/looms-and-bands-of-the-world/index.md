@@ -7,7 +7,7 @@ path: "/apps/looms-and-bands-of-the-world/"
 
 A mobile app (iPhone, iPad & Android) with 14 playable loom, band and braiding traditions from 7 countries. Live on the App Store.
 
-Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
+Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The loom and band crafts
 

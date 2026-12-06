@@ -7,7 +7,7 @@ path: "/apps/mallet-music-of-the-world/"
 
 A mobile app (iPhone, iPad & Android) with 4 playable mallet instruments from 3 countries. Live on Google Play and the App Store.
 
-Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
+Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The mallet instruments
 

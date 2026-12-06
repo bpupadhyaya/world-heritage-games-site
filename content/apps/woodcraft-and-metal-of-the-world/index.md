@@ -7,7 +7,7 @@ path: "/apps/woodcraft-and-metal-of-the-world/"
 
 A mobile app (iPhone, iPad & Android) with 13 playable woodcraft, lacquer and metalwork traditions from 10 countries. Live on Google Play and the App Store.
 
-Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
+Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The woodcraft and metal crafts
 

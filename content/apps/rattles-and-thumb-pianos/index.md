@@ -7,7 +7,7 @@ path: "/apps/rattles-and-thumb-pianos/"
 
 A mobile app (iPhone, iPad & Android) with 11 playable rattles, scrapers and thumb pianos from 7 countries. Live on Google Play and the App Store.
 
-Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
+Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The rattles and thumb pianos
 

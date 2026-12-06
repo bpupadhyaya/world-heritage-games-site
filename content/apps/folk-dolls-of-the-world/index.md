@@ -7,7 +7,7 @@ path: "/apps/folk-dolls-of-the-world/"
 
 A mobile app (iPhone, iPad & Android) with 6 playable folk doll traditions from 3 countries. Submitted to the App Store; in review. Store links appear here the day it goes live.
 
-Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
+Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The folk dolls
 

@@ -7,7 +7,7 @@ path: "/apps/horns-and-flutes-of-the-world/"
 
 A mobile app (iPhone, iPad & Android) with 9 playable horns, trumpets, whistles and flutes from 7 countries. Submitted to the App Store; in review. Store links appear here the day it goes live.
 
-Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
+Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The horns and flutes
 

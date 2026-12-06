@@ -7,7 +7,7 @@ path: "/apps/music-and-dance-of-the-world/"
 
 A mobile app (iPhone, iPad & Android) with 10 playable instruments and dances from 24 countries. Live on the App Store and Google Play.
 
-Version 1.0.0, free to play with ads, one-time purchase to remove ads, works offline.
+Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The instruments and dances
 
