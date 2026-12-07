@@ -1,13 +1,13 @@
 ---
 title: "Sports & Skill of the World"
-description: "Sports & Skill of the World: 18 playable sports and skill games from 23 countries for iPhone, iPad and Android."
+description: "Sports & Skill of the World: 18 playable sports and skill games from 22 countries for iPhone, iPad and Android."
 path: "/apps/sports-and-skill-of-the-world/"
 ---
 # Sports & Skill of the World
 
-A mobile app (iPhone, iPad & Android) with 18 playable sports and skill games from 23 countries. Live on the App Store and Google Play.
+A mobile app (iPhone, iPad & Android) with 18 playable sports and skill games from 22 countries. Live on the App Store and Google Play.
 
-Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
+Version 1.1.1, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
 ## The sports and skill games
 
