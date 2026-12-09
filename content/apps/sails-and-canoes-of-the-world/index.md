@@ -5,7 +5,7 @@ path: "/apps/sails-and-canoes-of-the-world/"
 ---
 # Sails & Canoes of the World
 
-A mobile app (iPhone, iPad & Android) with 7 playable sailing and paddling craft from 7 countries. Live on the App Store.
+A mobile app (iPhone, iPad & Android) with 7 playable sailing and paddling craft from 7 countries. Live on Google Play and the App Store.
 
 Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 

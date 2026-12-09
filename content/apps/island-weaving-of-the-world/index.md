@@ -5,7 +5,7 @@ path: "/apps/island-weaving-of-the-world/"
 ---
 # Island Weaving of the World
 
-A mobile app (iPhone, iPad & Android) with 7 playable Pacific weaving and bark-cloth crafts from 4 countries. Live on the App Store.
+A mobile app (iPhone, iPad & Android) with 7 playable Pacific weaving and bark-cloth crafts from 4 countries. Live on Google Play and the App Store.
 
 Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 

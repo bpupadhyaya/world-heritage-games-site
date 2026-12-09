@@ -5,7 +5,7 @@ path: "/apps/stitch-and-thread-of-the-world/"
 ---
 # Stitch & Thread of the World
 
-A mobile app (iPhone, iPad & Android) with 7 playable European embroidery and thread-work traditions from 6 countries. Live on the App Store.
+A mobile app (iPhone, iPad & Android) with 7 playable European embroidery and thread-work traditions from 6 countries. Live on Google Play and the App Store.
 
 Version 1.1.1, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 

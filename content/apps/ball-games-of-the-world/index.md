@@ -5,7 +5,7 @@ path: "/apps/ball-games-of-the-world/"
 ---
 # Ball Games of the World
 
-A mobile app (iPhone, iPad & Android) with 11 playable ball sports and games from 15 countries. Live on the App Store.
+A mobile app (iPhone, iPad & Android) with 11 playable ball sports and games from 15 countries. Live on Google Play and the App Store.
 
 Version 1.1.1, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 

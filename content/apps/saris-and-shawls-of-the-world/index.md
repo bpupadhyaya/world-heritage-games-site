@@ -5,7 +5,7 @@ path: "/apps/saris-and-shawls-of-the-world/"
 ---
 # Saris & Shawls of the World
 
-A mobile app (iPhone, iPad & Android) with 8 playable sari and shawl weaving traditions across India from 1 countries. Submitted to the App Store; in review. Store links appear here the day it goes live.
+A mobile app (iPhone, iPad & Android) with 8 playable sari and shawl weaving traditions across India from 1 countries. Live on Google Play. Submitted to the App Store; in review, and the store link appears here the day it goes live.
 
 Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 

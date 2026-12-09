@@ -5,7 +5,7 @@ path: "/apps/mats-and-wicker-of-the-world/"
 ---
 # Mats & Wicker of the World
 
-A mobile app (iPhone, iPad & Android) with 8 playable mat and wicker weaving traditions from 6 countries. Live on the App Store.
+A mobile app (iPhone, iPad & Android) with 8 playable mat and wicker weaving traditions from 6 countries. Live on Google Play and the App Store.
 
 Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
