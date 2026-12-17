@@ -49,3 +49,4 @@ path: "/apps/"
 - [Handmade Paper of the World](../apps/handmade-paper-of-the-world/index.md): 6 playable games
 - [Bells & Log Drums](../apps/bells-and-log-drums/index.md): 6 playable games
 - [Ball Games of the World](../apps/ball-games-of-the-world/index.md): 11 playable games
+- [Board & Dice of the World](../apps/board-and-dice-of-the-world/index.md): 11 playable games
