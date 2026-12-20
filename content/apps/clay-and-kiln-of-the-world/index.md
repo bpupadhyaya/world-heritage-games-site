@@ -5,7 +5,7 @@ path: "/apps/clay-and-kiln-of-the-world/"
 ---
 # Clay & Kiln of the World
 
-A mobile app (iPhone, iPad & Android) with 8 playable pottery and ceramic traditions of the Americas from 5 countries. Submitted to the App Store; in review. Store links appear here the day it goes live.
+A mobile app (iPhone, iPad & Android) with 8 playable pottery and ceramic traditions of the Americas from 5 countries. Live on Google Play. Submitted to the App Store; in review, and the store link appears here the day it goes live.
 
 Version 1.0.0, free to play with ads, an optional monthly ad-free subscription per game, works offline.
 
